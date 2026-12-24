@@ -43,7 +43,7 @@ shared = wet.get_shared_project()  # → shared_nobak project
 | `projects/projects.py` | `get_sglx_project(name)`, `get_wne_project(name)` — cached project loading |
 | `projects/projects.yaml` | Project definitions: name → mount point mappings |
 | `subjects/subjects.py` | `get_sglx_subject(name)`, `get_subject_library()` — cached subject loading |
-| `subjects/*.yml` | 55 subject YAML files (ANPIX, CNPIX, ACR, SST prefixes) |
+| `subjects/*.yml` | Subject YAML files, one per animal (ANPIX, CNPIX, ACR, SST prefixes) |
 | `subjects/wne_sglx_cache.pqt` | Parquet cache of subject metadata (auto-refreshed) |
 | `core.py` | `get_shared_project()` |
 | `constants.py` | `Files` enum |
@@ -69,7 +69,7 @@ See `gfys_workspace/docs/DATA.md` for the full project list.
 
 ## Subjects
 
-55 YAML files in `subjects/`, one per animal. Subject names: `CNPIX{N}-{Name}`, `ANPIX{N}-{Name}`, etc.
+One YAML file per animal in `subjects/`. Subject names: `CNPIX{N}-{Name}`, `ANPIX{N}-{Name}`, etc.
 
 Each YAML defines:
 - `recording_sessions`: paths to raw SpikeGLX data on NAS
